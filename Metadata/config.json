@@ -1,0 +1,9 @@
+{
+  "SCRIPT_DIR": "/workspace",
+  "DATA_DIR": "/workspace/dataset_final_enriched",
+  "TRAIN_CSV": "/workspace/dataset_final_enriched/fields_train_enriched.csv",
+  "VAL_CSV": "/workspace/dataset_final_enriched/fields_val_enriched.csv",
+  "OUT_DIR": "/workspace/pinn_runs/maxwell_o2",
+  "SEED": 1337,
+  "DEVICE": "cuda",
+  "DTYPE": 

@@ -1,0 +1,3 @@
+model_name,model_type,dataset,target_set,n_samples,rmse,mae,r2,near_if_ratio,abs_err_corr_intensity,phys_rel_curlE_rms,phys_rel_divB_rms,notes
+trained_models/mlp_B/mlp_B_EH_energy.pt,mlp,fields_test_enriched.csv,EH_energy,7447,1.7491141512261634,0.9594150587209399,0.7662144920365188,3.5450197143041926,0.3154949007566272,,,"OK; dropped_oob=0; dropped_outliers=53; n0=7500; arch=[128, 128]"
+trained_models/poly_ridge/poly_ridge_EH_energy_deg5_a1e-06.joblib,poly,fields_test_enriched.csv,EH_energy,7447,1.7397991663235106,0.9343620105485506,0.7686979317069711,3.568726985416,0.32230967661543924,,,OK; dropped_oob=0; dropped_outliers=53; n0=7500

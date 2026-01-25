@@ -1,0 +1,15 @@
+{
+  "mode": "B (full dataset, shared MLP across pol; run_id excluded)",
+  "target": "EH_energy",
+  "best_val_loss_scaled": 0.1744985693755249,
+  "test_metrics": {
+    "mse": 3.5226240158081055,
+    "rmse": 1.8768654762150925,
+    "mae": 0.9809218645095825,
+    "r2": 0.7392876148223877
+  },
+  "model_path": "C:\\Users\\adm\\Desktop\\SecondIndividual\\Dataset\\Clean\\trained_models\\mlp_B\\mlp_B_EH_energy.pt",
+  "preprocess_path": "C:\\Users\\adm\\Desktop\\SecondIndividual\\Dataset\\Clean\\trained_models\\mlp_B\\preprocess.joblib",
+  "y_scaler_path": "C:\\Users\\adm\\Desktop\\SecondIndividual\\Dataset\\Clean\\trained_models\\mlp_B\\y_scaler.joblib",
+  "predictions_path": "C:\\Users\\adm\\Desktop\\SecondIndividual\\Dataset\\Clean\\trained_models\\mlp_B\\predictions_test_EH_energy.csv"
+}

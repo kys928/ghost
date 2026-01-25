@@ -1,0 +1,25 @@
+{
+  "target": "EH_energy",
+  "filter_run_id": null,
+  "filter_pol": null,
+  "drop_outliers": true,
+  "numeric_features": [
+    "x",
+    "y",
+    "z"
+  ],
+  "categorical_features": [
+    "pol"
+  ],
+  "best_degree": 5,
+  "best_ridge_alpha": 1e-06,
+  "val_mse": 2.3674847601803677,
+  "test_metrics": {
+    "mse": 3.4863679093869817,
+    "rmse": 1.8671818094087629,
+    "mae": 0.9557655108903643,
+    "r2": 0.7419709393731229
+  },
+  "model_path": "C:\\Users\\adm\\Desktop\\SecondIndividual\\Dataset\\Clean\\trained_models\\poly_ridge\\poly_ridge_EH_energy_deg5_a1e-06.joblib",
+  "predictions_path": "C:\\Users\\adm\\Desktop\\SecondIndividual\\Dataset\\Clean\\trained_models\\poly_ridge\\predictions_test_EH_energy.csv"
+}

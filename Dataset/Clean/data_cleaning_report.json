@@ -1,0 +1,100 @@
+{
+  "reports": [
+    {
+      "file": "C:\\Users\\adm\\Desktop\\SecondIndividual\\Dataset\\fields_train.csv",
+      "split": "train",
+      "rows_in": 31500,
+      "rows_after_oob_drop": 31500,
+      "rows_out": 31476,
+      "coord_mode_chosen": "centered",
+      "in_bounds_fraction_centered": 1.0,
+      "in_bounds_fraction_zero": 0.13184126984126984,
+      "grid": {
+        "cell_size": [
+          10.0,
+          8.0,
+          8.0
+        ],
+        "resolution": 18,
+        "dx": 0.05555555555555555,
+        "Nx": 180,
+        "Ny": 144,
+        "Nz": 144
+      },
+      "oob_count_in_kept_df": 0,
+      "energy_outlier_count": 93,
+      "index_ranges": {
+        "ix_min": 27,
+        "ix_max": 154,
+        "iy_min": 27,
+        "iy_max": 118,
+        "iz_min": 27,
+        "iz_max": 118
+      }
+    },
+    {
+      "file": "C:\\Users\\adm\\Desktop\\SecondIndividual\\Dataset\\fields_val.csv",
+      "split": "val",
+      "rows_in": 6000,
+      "rows_after_oob_drop": 6000,
+      "rows_out": 5996,
+      "coord_mode_chosen": "centered",
+      "in_bounds_fraction_centered": 1.0,
+      "in_bounds_fraction_zero": 0.13383333333333333,
+      "grid": {
+        "cell_size": [
+          10.0,
+          8.0,
+          8.0
+        ],
+        "resolution": 18,
+        "dx": 0.05555555555555555,
+        "Nx": 180,
+        "Ny": 144,
+        "Nz": 144
+      },
+      "oob_count_in_kept_df": 0,
+      "energy_outlier_count": 19,
+      "index_ranges": {
+        "ix_min": 27,
+        "ix_max": 154,
+        "iy_min": 27,
+        "iy_max": 118,
+        "iz_min": 27,
+        "iz_max": 118
+      }
+    },
+    {
+      "file": "C:\\Users\\adm\\Desktop\\SecondIndividual\\Dataset\\fields_test.csv",
+      "split": "test",
+      "rows_in": 7500,
+      "rows_after_oob_drop": 7500,
+      "rows_out": 7493,
+      "coord_mode_chosen": "centered",
+      "in_bounds_fraction_centered": 1.0,
+      "in_bounds_fraction_zero": 0.13,
+      "grid": {
+        "cell_size": [
+          10.0,
+          8.0,
+          8.0
+        ],
+        "resolution": 18,
+        "dx": 0.05555555555555555,
+        "Nx": 180,
+        "Ny": 144,
+        "Nz": 144
+      },
+      "oob_count_in_kept_df": 0,
+      "energy_outlier_count": 45,
+      "index_ranges": {
+        "ix_min": 27,
+        "ix_max": 154,
+        "iy_min": 27,
+        "iy_max": 118,
+        "iz_min": 27,
+        "iz_max": 118
+      }
+    }
+  ]
+}

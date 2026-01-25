@@ -1,0 +1,2 @@
+model,ckpt_path,std_path,fourier_M,in_dim,width,alpha,xi_mean,xi_std,xi_p01,xi_p99,Z_mean,Z_std,n_rows,corr_xi_EH_energy
+best_Ghost,C:\Users\adm\Desktop\SecondIndividual\trained_models\pinn\Ghost\best_Ghost.pt,C:\Users\adm\Desktop\SecondIndividual\Metadata\Ghost_standardizers_best.json,64,145,256,0.010000001639127731,-0.024034297093749046,1.6179199519683607e-05,-0.024068810045719147,-0.024001911282539368,0.9997596144676208,1.6282741910345067e-07,7500,0.03535528240897138
